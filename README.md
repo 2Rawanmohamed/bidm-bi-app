@@ -2,7 +2,7 @@
 
 Interactive BI dashboard (BIDM – Section 5, Assignment 3) built with **Streamlit + Plotly + Pandas**.
 
-🔗 **Live app:** `https://<your-app-name>.streamlit.app`  ← replace after deploying
+🔗 **Live app:** `https://bidm-bi-app-tmx3lzmzcrk3yzcseruhiw.streamlit.app/`  ← replace after deploying
 📸 **Screenshot:** add `docs/screenshot.png` and uncomment the line below
 <!-- ![Dashboard](docs/screenshot.png) -->
 

@@ -6,7 +6,7 @@ Interactive BI dashboard (BIDM – Section 5, Assignment 3) built with **Streaml
 
 📸 **Screenshot:**
 
-![Dashboard](screenshot.png)
+![Dashboard](https://github.com/2Rawanmohamed/bidm-bi-app/raw/main/screenshot.png)
 
 ## Dataset
 **Superstore Sales** – a real, widely used retail dataset (source: `curran/data` on GitHub, also on Kaggle).

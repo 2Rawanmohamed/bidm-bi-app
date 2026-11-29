@@ -2,9 +2,9 @@
 
 Interactive BI dashboard (BIDM – Section 5, Assignment 3) built with **Streamlit + Plotly + Pandas**.
 
-🔗 **Live app:** `https://bidm-bi-app-tmx3lzmzcrk3yzcseruhiw.streamlit.app/`  ← replace after deploying
-📸 **Screenshot:** add `docs/screenshot.png` and uncomment the line below
- ![Dashboard](docs/screenshot.png)
+🔗 **Live app:** `https://bidm-bi-app-tmx3lzmzcrk3yzcseruhiw.streamlit.app/` 
+📸 **Screenshot:** add screenshot `docs/screenshot.png`
+ ![Dashboard](screenshot.png)
 
 ## Features
 - 4 sidebar filters (Date, Branch, Category, Channel) with empty-state handling
